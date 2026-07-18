@@ -4,7 +4,7 @@ RightDesk converts real-life legal problems into actionable legal outputs. Inste
 
 Live App
 Click here to use RightDesk
-https://8f2793c4f767450e15.gradio.live/
+(https://dddb013d90bb41e85f.gradio.live/)
 What it does
 Understands your situation
 Explains your legal rights under Pakistani law
